@@ -1,0 +1,15 @@
+.matplotlib_cache/
+.vscode/
+.DS_Store
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.egg-info/
+dist/
+.venv/
+.pycache/
